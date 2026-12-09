@@ -9,7 +9,7 @@
 <link>https://www2.stat.duke.edu/~pdh10/essays/</link>
 <atom:link href="https://www2.stat.duke.edu/~pdh10/essays/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.10.19</generator>
+<generator>quarto-1.9.37</generator>
 <lastBuildDate>Sat, 21 Nov 2026 05:00:00 GMT</lastBuildDate>
 <item>
   <title>Blue-collar statistical science</title>
@@ -59,7 +59,7 @@
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
 <div id="ref-hoff_2022a" class="csl-entry">
 Hoff, P. D. 2022. <span>“Smaller <span><img src="https://latex.codecogs.com/png.latex?p"></span>-Values via Indirect Information.”</span> <em>J. Amer. Statist. Assoc.</em> 117 (539): 1254–69. <a href="https://doi.org/10.1080/01621459.2020.1844720">https://doi.org/10.1080/01621459.2020.1844720</a>.
 </div>
