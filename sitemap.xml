@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www2.stat.duke.edu/~pdh10/teaching.html</loc>
-    <lastmod>2026-09-12T11:45:17.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www2.stat.duke.edu/~pdh10/essays/index.html</loc>
-    <lastmod>2026-11-23T20:13:22.000Z</lastmod>
+    <lastmod>2026-11-23T20:13:22.220Z</lastmod>
   </url>
   <url>
-    <loc>https://www2.stat.duke.edu/~pdh10/essays/bayes_without_posteriors.html</loc>
-    <lastmod>2026-11-20T23:22:48.939Z</lastmod>
+    <loc>https://www2.stat.duke.edu/~pdh10/essays/blue_collar_stats.html</loc>
+    <lastmod>2026-11-23T20:11:48.944Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www2.stat.duke.edu/~pdh10/bookETLSM.html</loc>
+    <lastmod>2026-12-09T22:59:03.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www2.stat.duke.edu/~pdh10/index.html</loc>
+    <lastmod>2026-12-10T21:25:57.951Z</lastmod>
   </url>
   <url>
     <loc>https://www2.stat.duke.edu/~pdh10/research.html</loc>
     <lastmod>2026-09-13T11:21:55.000Z</lastmod>
   </url>
   <url>
+    <loc>https://www2.stat.duke.edu/~pdh10/about.html</loc>
+    <lastmod>2026-12-09T22:01:46.671Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www2.stat.duke.edu/~pdh10/teaching.html</loc>
+    <lastmod>2026-09-12T11:45:17.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://www2.stat.duke.edu/~pdh10/bookFCBSM.html</loc>
-    <lastmod>2026-12-09T21:43:08.000Z</lastmod>
+    <lastmod>2026-12-09T21:43:08.336Z</lastmod>
   </url>
   <url>
     <loc>https://www2.stat.duke.edu/~pdh10/books.html</loc>
-    <lastmod>2026-12-09T21:37:47.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www2.stat.duke.edu/~pdh10/bookETLSM.html</loc>
-    <lastmod>2026-12-09T22:59:03.323Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www2.stat.duke.edu/~pdh10/index.html</loc>
-    <lastmod>2026-12-09T22:01:33.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www2.stat.duke.edu/~pdh10/about.html</loc>
-    <lastmod>2026-12-09T22:01:46.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www2.stat.duke.edu/~pdh10/essays/blue_collar_stats.html</loc>
-    <lastmod>2026-11-23T20:11:48.000Z</lastmod>
+    <lastmod>2026-12-09T21:37:47.568Z</lastmod>
   </url>
   <url>
     <loc>https://www2.stat.duke.edu/~pdh10/essays/gibbs_within_mh.html</loc>
-    <lastmod>2026-11-23T19:34:47.000Z</lastmod>
+    <lastmod>2026-11-23T19:34:47.979Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www2.stat.duke.edu/~pdh10/essays/bayes_without_posteriors.html</loc>
+    <lastmod>2026-11-20T23:22:48.000Z</lastmod>
   </url>
 </urlset>
